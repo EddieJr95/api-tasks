@@ -1,0 +1,245 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\edval\\source\\repos\\MyNewApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E6670582-2139-4FE0-8AC6-AD595129034D}|MyNewApp\\MyNewApp.csproj|c:\\users\\edval\\source\\repos\\mynewapp\\mynewapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6670582-2139-4FE0-8AC6-AD595129034D}|MyNewApp\\MyNewApp.csproj|solutionrelative:mynewapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6670582-2139-4FE0-8AC6-AD595129034D}|MyNewApp\\MyNewApp.csproj|c:\\users\\edval\\source\\repos\\mynewapp\\mynewapp\\context\\taskdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6670582-2139-4FE0-8AC6-AD595129034D}|MyNewApp\\MyNewApp.csproj|solutionrelative:mynewapp\\context\\taskdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6670582-2139-4FE0-8AC6-AD595129034D}|MyNewApp\\MyNewApp.csproj|c:\\users\\edval\\source\\repos\\mynewapp\\mynewapp\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E6670582-2139-4FE0-8AC6-AD595129034D}|MyNewApp\\MyNewApp.csproj|solutionrelative:mynewapp\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6670582-2139-4FE0-8AC6-AD595129034D}|MyNewApp\\MyNewApp.csproj|c:\\users\\edval\\source\\repos\\mynewapp\\mynewapp\\dtos\\responses\\taskresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6670582-2139-4FE0-8AC6-AD595129034D}|MyNewApp\\MyNewApp.csproj|solutionrelative:mynewapp\\dtos\\responses\\taskresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6670582-2139-4FE0-8AC6-AD595129034D}|MyNewApp\\MyNewApp.csproj|c:\\users\\edval\\source\\repos\\mynewapp\\mynewapp\\dtos\\requests\\taskcreaterequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6670582-2139-4FE0-8AC6-AD595129034D}|MyNewApp\\MyNewApp.csproj|solutionrelative:mynewapp\\dtos\\requests\\taskcreaterequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6670582-2139-4FE0-8AC6-AD595129034D}|MyNewApp\\MyNewApp.csproj|c:\\users\\edval\\source\\repos\\mynewapp\\mynewapp\\dtos\\requests\\taskupdaterequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6670582-2139-4FE0-8AC6-AD595129034D}|MyNewApp\\MyNewApp.csproj|solutionrelative:mynewapp\\dtos\\requests\\taskupdaterequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6670582-2139-4FE0-8AC6-AD595129034D}|MyNewApp\\MyNewApp.csproj|c:\\users\\edval\\source\\repos\\mynewapp\\mynewapp\\dtos\\requests\\taskreadrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6670582-2139-4FE0-8AC6-AD595129034D}|MyNewApp\\MyNewApp.csproj|solutionrelative:mynewapp\\dtos\\requests\\taskreadrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6670582-2139-4FE0-8AC6-AD595129034D}|MyNewApp\\MyNewApp.csproj|c:\\users\\edval\\source\\repos\\mynewapp\\mynewapp\\entities\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6670582-2139-4FE0-8AC6-AD595129034D}|MyNewApp\\MyNewApp.csproj|solutionrelative:mynewapp\\entities\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6670582-2139-4FE0-8AC6-AD595129034D}|MyNewApp\\MyNewApp.csproj|c:\\users\\edval\\source\\repos\\mynewapp\\mynewapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E6670582-2139-4FE0-8AC6-AD595129034D}|MyNewApp\\MyNewApp.csproj|solutionrelative:mynewapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6670582-2139-4FE0-8AC6-AD595129034D}|MyNewApp\\MyNewApp.csproj|c:\\users\\edval\\source\\repos\\mynewapp\\mynewapp\\enums\\taskstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6670582-2139-4FE0-8AC6-AD595129034D}|MyNewApp\\MyNewApp.csproj|solutionrelative:mynewapp\\enums\\taskstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6670582-2139-4FE0-8AC6-AD595129034D}|MyNewApp\\MyNewApp.csproj|c:\\users\\edval\\source\\repos\\mynewapp\\mynewapp\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6670582-2139-4FE0-8AC6-AD595129034D}|MyNewApp\\MyNewApp.csproj|solutionrelative:mynewapp\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6670582-2139-4FE0-8AC6-AD595129034D}|MyNewApp\\MyNewApp.csproj|c:\\users\\edval\\source\\repos\\mynewapp\\mynewapp\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6670582-2139-4FE0-8AC6-AD595129034D}|MyNewApp\\MyNewApp.csproj|solutionrelative:mynewapp\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6670582-2139-4FE0-8AC6-AD595129034D}|MyNewApp\\MyNewApp.csproj|c:\\users\\edval\\source\\repos\\mynewapp\\mynewapp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E6670582-2139-4FE0-8AC6-AD595129034D}|MyNewApp\\MyNewApp.csproj|solutionrelative:mynewapp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6670582-2139-4FE0-8AC6-AD595129034D}|MyNewApp\\MyNewApp.csproj|c:\\users\\edval\\source\\repos\\mynewapp\\mynewapp\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6670582-2139-4FE0-8AC6-AD595129034D}|MyNewApp\\MyNewApp.csproj|solutionrelative:mynewapp\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TaskResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\edval\\source\\repos\\MyNewApp\\MyNewApp\\DTOs\\Responses\\TaskResponseDTO.cs",
+              "RelativeDocumentMoniker": "MyNewApp\\DTOs\\Responses\\TaskResponseDTO.cs",
+              "ToolTip": "C:\\Users\\edval\\source\\repos\\MyNewApp\\MyNewApp\\DTOs\\Responses\\TaskResponseDTO.cs",
+              "RelativeToolTip": "MyNewApp\\DTOs\\Responses\\TaskResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T13:38:37.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\edval\\source\\repos\\MyNewApp\\MyNewApp\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "MyNewApp\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\edval\\source\\repos\\MyNewApp\\MyNewApp\\appsettings.Development.json",
+              "RelativeToolTip": "MyNewApp\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-05T00:26:59.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TaskDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\edval\\source\\repos\\MyNewApp\\MyNewApp\\Context\\TaskDbContext.cs",
+              "RelativeDocumentMoniker": "MyNewApp\\Context\\TaskDbContext.cs",
+              "ToolTip": "C:\\Users\\edval\\source\\repos\\MyNewApp\\MyNewApp\\Context\\TaskDbContext.cs",
+              "RelativeToolTip": "MyNewApp\\Context\\TaskDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T12:40:16.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\edval\\source\\repos\\MyNewApp\\MyNewApp\\Program.cs",
+              "RelativeDocumentMoniker": "MyNewApp\\Program.cs",
+              "ToolTip": "C:\\Users\\edval\\source\\repos\\MyNewApp\\MyNewApp\\Program.cs",
+              "RelativeToolTip": "MyNewApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T18:08:01.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TaskCreateRequestDTO.cs",
+              "DocumentMoniker": "C:\\Users\\edval\\source\\repos\\MyNewApp\\MyNewApp\\DTOs\\Requests\\TaskCreateRequestDTO.cs",
+              "RelativeDocumentMoniker": "MyNewApp\\DTOs\\Requests\\TaskCreateRequestDTO.cs",
+              "ToolTip": "C:\\Users\\edval\\source\\repos\\MyNewApp\\MyNewApp\\DTOs\\Requests\\TaskCreateRequestDTO.cs",
+              "RelativeToolTip": "MyNewApp\\DTOs\\Requests\\TaskCreateRequestDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T12:43:45.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TaskReadRequestDTO.cs",
+              "DocumentMoniker": "C:\\Users\\edval\\source\\repos\\MyNewApp\\MyNewApp\\DTOs\\Requests\\TaskReadRequestDTO.cs",
+              "RelativeDocumentMoniker": "MyNewApp\\DTOs\\Requests\\TaskReadRequestDTO.cs",
+              "ToolTip": "C:\\Users\\edval\\source\\repos\\MyNewApp\\MyNewApp\\DTOs\\Requests\\TaskReadRequestDTO.cs",
+              "RelativeToolTip": "MyNewApp\\DTOs\\Requests\\TaskReadRequestDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T12:44:05.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TaskUpdateRequestDTO.cs",
+              "DocumentMoniker": "C:\\Users\\edval\\source\\repos\\MyNewApp\\MyNewApp\\DTOs\\Requests\\TaskUpdateRequestDTO.cs",
+              "RelativeDocumentMoniker": "MyNewApp\\DTOs\\Requests\\TaskUpdateRequestDTO.cs",
+              "ToolTip": "C:\\Users\\edval\\source\\repos\\MyNewApp\\MyNewApp\\DTOs\\Requests\\TaskUpdateRequestDTO.cs",
+              "RelativeToolTip": "MyNewApp\\DTOs\\Requests\\TaskUpdateRequestDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T12:44:24.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Task.cs",
+              "DocumentMoniker": "C:\\Users\\edval\\source\\repos\\MyNewApp\\MyNewApp\\Entities\\Task.cs",
+              "RelativeDocumentMoniker": "MyNewApp\\Entities\\Task.cs",
+              "ToolTip": "C:\\Users\\edval\\source\\repos\\MyNewApp\\MyNewApp\\Entities\\Task.cs",
+              "RelativeToolTip": "MyNewApp\\Entities\\Task.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T11:10:26.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\edval\\source\\repos\\MyNewApp\\MyNewApp\\appsettings.json",
+              "RelativeDocumentMoniker": "MyNewApp\\appsettings.json",
+              "ToolTip": "C:\\Users\\edval\\source\\repos\\MyNewApp\\MyNewApp\\appsettings.json",
+              "RelativeToolTip": "MyNewApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-05T13:10:10.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TaskStatus.cs",
+              "DocumentMoniker": "C:\\Users\\edval\\source\\repos\\MyNewApp\\MyNewApp\\Enums\\TaskStatus.cs",
+              "RelativeDocumentMoniker": "MyNewApp\\Enums\\TaskStatus.cs",
+              "ToolTip": "C:\\Users\\edval\\source\\repos\\MyNewApp\\MyNewApp\\Enums\\TaskStatus.cs",
+              "RelativeToolTip": "MyNewApp\\Enums\\TaskStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T12:52:57.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\edval\\source\\repos\\MyNewApp\\MyNewApp\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "MyNewApp\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\edval\\source\\repos\\MyNewApp\\MyNewApp\\WeatherForecast.cs",
+              "RelativeToolTip": "MyNewApp\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T18:15:46.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\edval\\source\\repos\\MyNewApp\\MyNewApp\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "MyNewApp\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\edval\\source\\repos\\MyNewApp\\MyNewApp\\Controllers\\UserController.cs",
+              "RelativeToolTip": "MyNewApp\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T22:47:58.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\edval\\source\\repos\\MyNewApp\\MyNewApp\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "MyNewApp\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\edval\\source\\repos\\MyNewApp\\MyNewApp\\Properties\\launchSettings.json",
+              "RelativeToolTip": "MyNewApp\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-05T00:27:04.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\edval\\source\\repos\\MyNewApp\\MyNewApp\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "MyNewApp\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\edval\\source\\repos\\MyNewApp\\MyNewApp\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "MyNewApp\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T20:23:20.706Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
