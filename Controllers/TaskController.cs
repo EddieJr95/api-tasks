@@ -1,108 +1,123 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using MyNewApp.Context;
+using MyNewApp.DTOs.Requests;
+using MyNewApp.DTOs.Responses;
 using MyNewApp.Entities;
+using MyNewApp.Services;
+using System.Threading.Tasks;
 
 namespace MyNewApp.Controllers
 {
     [ApiController]
-    [Route("[controller]")]
+    [Route("api/[controller]")]
     public class TaskController : ControllerBase
     {
-        private readonly TaskDbContext _context;
-        public TaskController(TaskDbContext context)
+        //private readonly TaskDbContext _context;
+        private readonly ITaskService _service;
+        /*public TaskController(TaskDbContext context)
+         {
+             _context = context;
+         }*/
+
+        public TaskController(ITaskService service)
         {
-            _context = context;
-        }
-        [HttpPost("CreateTask")]
-        public IActionResult CreateTask(Entities.Task task)
-        {
-            _context.Add(task);
-            _context.SaveChanges();
-            return Ok(task);
+            _service = service;
         }
 
+        [HttpPost("CreateTask")]
+        public async Task<IActionResult> CreateTask([FromBody] TaskCreateRequestDTO dto)
+        {
+            if (dto == null)
+                return BadRequest("Dados inválidos.");
+
+            var createdTask = await _service.CreateTask(dto);
+            return Ok(createdTask);
+
+        }
         [HttpGet("FindAllTasks")]
         public async Task<IActionResult> FindAllTasks()
         {
 
-            var tasks = await _context.Tasks.ToListAsync();
+            var tasks = await _service.FindAllTasks();
+            if (!tasks.Any())
+                return NotFound();
             return Ok(tasks);
         }
-        [HttpGet("FindTaskById/{Id}")]
-        public IActionResult FindTaskById(int Id)
+
+        [HttpGet("FindTaskById/{id}")]
+        public async Task<IActionResult> FindTaskById(int id)
         {
-            var task = _context.Tasks.Find(Id);
+            var task = await _service.FindTaskById(id);
             if (task == null)
-            {
+
                 return NotFound();
-            }
+
             return Ok(task);
         }
 
         [HttpGet("FindTaskByStatus")]
-        public IActionResult FindTaskbyStatus(int status)
+        public async Task<IActionResult> FindTaskbyStatus(string status)
         {
-            var task = _context.Tasks.Where(x => (int)x.Status == status);
-            if (!task.Any())
-            {
+
+            if (!Enum.TryParse<Enums.TaskStatus>(status, true, out var statusEnum))
+                return BadRequest($"Status inválido: {status}");
+
+            var tasks = await _service.FindTaskByStatus(statusEnum);
+
+            if (!tasks.Any())
+
                 return NotFound();
-            }
-            return Ok(task);
+
+            return Ok(tasks);
         }
 
         [HttpGet("FindTaskByTaskOwner")]
-        public IActionResult FindTaskByTaskOwner(string taskOwner)
+        public async Task<IActionResult> FindTaskByTaskOwner(string taskOwner)
         {
-            var task = _context.Tasks.Where(x => x.TaskOwner.Contains(taskOwner));
-            if (!task.Any())
-            {
+            var tasks = await _service.FindTaskByTaskOwner(taskOwner);
+
+            if (!tasks.Any())
+
                 return NotFound();
-            }
-            return Ok(task);
+
+            return Ok(tasks);
         }
 
         [HttpGet("FindTaskByDueDate")]
-        public IActionResult FindTaskByDueTime(DateTime dueDate)
+        public async Task<IActionResult> FindTaskByDueDate(DateTime dueDate)
         {
-            var task = _context.Tasks.Where(x => x.DueDate <= dueDate).ToList();
-            if (!task.Any())
-            {
+            //var task = await _context.Tasks.Where(x => x.DueDate <= dueDate).ToListAsync();
+            var tasks = await _service.FindTaskByDueDate(dueDate);
+            if (!tasks.Any())
+
                 return NotFound();
-            }
-            return Ok(task);
+
+            return Ok(tasks);
         }
 
 
         [HttpPut("UpdateTask/{id}")]
-        public IActionResult UpdateTask(int id, Entities.Task task)
+        public async Task<IActionResult> UpdateTask(int id, TaskUpdateRequestDTO dto)
         {
-            var taskBd = _context.Tasks.Find(id);
-            if (taskBd == null)
-            {
-                return NotFound();
-            }
+            var task = await _service.UpdateTask(id, dto);
 
-            taskBd.Title = task.Title;
-            taskBd.Description = task.Description;
-            taskBd.UpdateDate = DateTime.UtcNow;
-            taskBd.DueDate = task.DueDate;
-            taskBd.Status = task.Status;
-            taskBd.TaskOwner = task.TaskOwner;
-            _context.SaveChanges();
-            return Ok(taskBd);
+            if (task == null)
+
+                return NotFound();
+
+            return Ok(task);
         }
 
         [HttpDelete("DeleteTask/{id}")]
-        public IActionResult DeleteTaskById(int id)
+        public async Task<IActionResult> DeleteTask(int id)
         {
-            var taskBd = _context.Tasks.Find(id);
-            if (taskBd == null)
-            {
+
+            var deletedTask = await _service.DeleteTask(id);
+            if (!deletedTask)
+
                 return NotFound();
-            }
-            _context.Tasks.Remove(taskBd);
-            _context.SaveChanges();
+
             return NoContent();
         }
     }

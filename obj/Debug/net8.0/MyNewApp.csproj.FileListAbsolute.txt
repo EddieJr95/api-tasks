@@ -270,3 +270,4 @@ C:\Users\edval\source\repos\MyNewApp\obj\Debug\net8.0\refint\MyNewApp.dll
 C:\Users\edval\source\repos\MyNewApp\obj\Debug\net8.0\MyNewApp.pdb
 C:\Users\edval\source\repos\MyNewApp\obj\Debug\net8.0\MyNewApp.genruntimeconfig.cache
 C:\Users\edval\source\repos\MyNewApp\obj\Debug\net8.0\ref\MyNewApp.dll
+C:\Users\edval\source\repos\MyNewApp\obj\Debug\net8.0\MyNewApp.sourcelink.json

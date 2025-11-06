@@ -10,13 +10,13 @@ namespace MyNewApp.Entities
         public int Id { get; set; }
         [Required]
         public required string Title { get; set; }
-        public string? Description { get; set; }
+        public string? Description { get; set; } 
         [DatabaseGenerated(DatabaseGeneratedOption.Computed)]
         public DateTime? CreatedDate { get; set; }
         public DateTime? DueDate { get; set; }
         public DateTime? UpdateDate { get; set; }
         [Required]
-        public required TaskStatus Status { get; set; }
+        public required Enums.TaskStatus Status { get; set; }
         [Required]
         public required string TaskOwner { get; set; }
     }

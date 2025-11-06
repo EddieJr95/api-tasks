@@ -15,7 +15,12 @@ namespace MyNewApp.Context
 
             modelBuilder.Entity<Entities.Task>()
                 .Property(t => t.CreatedDate)
-                .HasDefaultValueSql("NOW()"); 
+                .HasDefaultValueSql("NOW()");
+
+            modelBuilder.Entity<Entities.Task>()
+           .Property(t => t.Status)
+           .HasConversion<string>();
         }
+
     }
 }

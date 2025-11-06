@@ -11,7 +11,7 @@ namespace MyNewApp.DTOs.Requests
 
         public DateTime? DueDate { get; set; }
         [Required]
-        public TaskStatus Status { get; set; }
+        public Enums.TaskStatus Status { get; set; }
 
         [Required]
         public string TaskOwner { get; set; } = string.Empty;
