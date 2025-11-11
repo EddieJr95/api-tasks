@@ -1,11 +1,7 @@
 ﻿using Microsoft.AspNetCore.Mvc;
-using Microsoft.EntityFrameworkCore;
-using MyNewApp.Context;
 using MyNewApp.DTOs.Requests;
-using MyNewApp.DTOs.Responses;
-using MyNewApp.Entities;
 using MyNewApp.Services;
-using System.Threading.Tasks;
+
 
 namespace MyNewApp.Controllers
 {
@@ -13,13 +9,9 @@ namespace MyNewApp.Controllers
     [Route("api/[controller]")]
     public class TaskController : ControllerBase
     {
-        //private readonly TaskDbContext _context;
+        
         private readonly ITaskService _service;
-        /*public TaskController(TaskDbContext context)
-         {
-             _context = context;
-         }*/
-
+      
         public TaskController(ITaskService service)
         {
             _service = service;
@@ -36,10 +28,14 @@ namespace MyNewApp.Controllers
 
         }
         [HttpGet("FindAllTasks")]
-        public async Task<IActionResult> FindAllTasks()
+        public async Task<IActionResult> FindAllTasks(string? status, string? taskOwner, DateTime? dueDate)
         {
+            if (status != null && !Enum.TryParse<Enums.TaskStatus>(status, true, out var statusEnum))
+            {
+                return BadRequest($"Status inválido: {status}");
 
-            var tasks = await _service.FindAllTasks();
+            }
+            var tasks = await _service.FindAllTasks(status, taskOwner, dueDate);
             if (!tasks.Any())
                 return NotFound();
             return Ok(tasks);
@@ -56,45 +52,6 @@ namespace MyNewApp.Controllers
             return Ok(task);
         }
 
-        [HttpGet("FindTaskByStatus")]
-        public async Task<IActionResult> FindTaskbyStatus(string status)
-        {
-
-            if (!Enum.TryParse<Enums.TaskStatus>(status, true, out var statusEnum))
-                return BadRequest($"Status inválido: {status}");
-
-            var tasks = await _service.FindTaskByStatus(statusEnum);
-
-            if (!tasks.Any())
-
-                return NotFound();
-
-            return Ok(tasks);
-        }
-
-        [HttpGet("FindTaskByTaskOwner")]
-        public async Task<IActionResult> FindTaskByTaskOwner(string taskOwner)
-        {
-            var tasks = await _service.FindTaskByTaskOwner(taskOwner);
-
-            if (!tasks.Any())
-
-                return NotFound();
-
-            return Ok(tasks);
-        }
-
-        [HttpGet("FindTaskByDueDate")]
-        public async Task<IActionResult> FindTaskByDueDate(DateTime dueDate)
-        {
-            //var task = await _context.Tasks.Where(x => x.DueDate <= dueDate).ToListAsync();
-            var tasks = await _service.FindTaskByDueDate(dueDate);
-            if (!tasks.Any())
-
-                return NotFound();
-
-            return Ok(tasks);
-        }
 
 
         [HttpPut("UpdateTask/{id}")]

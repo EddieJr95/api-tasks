@@ -21,9 +21,63 @@ namespace MyNewApp.Repositories
             return task;
         }
 
-        public async Task<List<Entities.Task>> GetAllAsync()
+        public async Task<List<Entities.Task>> GetAllAsync(string? status, string? taskOwner, DateTime? dueDate)
         {
+            Enum.TryParse<Enums.TaskStatus>(status, true, out var statusEnum);
+            
+            //Busca Status
+
+            if (status != null && taskOwner == null && !(dueDate.HasValue))
+            {
+                
+                return await _context.Tasks
+                .Where(t => t.Status == statusEnum)
+                  .ToListAsync();
+            }
+            //Busca Status&&Responsável
+            if (status != null && taskOwner != null && !(dueDate.HasValue))
+            {
+
+                return await _context.Tasks
+                .Where(t => t.Status == statusEnum && t.TaskOwner.ToLower() == taskOwner.ToLower())
+                  .ToListAsync();
+            }
+            //Busca Status&&Responsável&&DataLimite
+            if (status != null && taskOwner != null && dueDate.HasValue)
+            {
+
+                return await _context.Tasks
+                .Where(t => t.Status == statusEnum && t.TaskOwner.ToLower() == taskOwner.ToLower() && t.DueDate <= dueDate)
+                  .ToListAsync();
+            }
+            //Busca Responsável
+            if (status == null && taskOwner != null && !(dueDate.HasValue))
+            {
+
+                return await _context.Tasks
+                .Where(t => t.TaskOwner.ToLower() == taskOwner.ToLower())
+                  .ToListAsync();
+            }
+            //Busca Responsável&&DataLimite
+            if (status == null && taskOwner != null && dueDate.HasValue)
+            {
+
+                return await _context.Tasks
+                .Where(t => t.TaskOwner.ToLower() == taskOwner.ToLower() && t.DueDate <= dueDate)
+                  .ToListAsync();
+            }
+            //Busca DataLimite
+            if (status == null && taskOwner == null && dueDate.HasValue)
+            {
+
+                return await _context.Tasks
+                .Where(t => t.DueDate <= dueDate)
+                  .ToListAsync();
+            }
+
+
             return await _context.Tasks.ToListAsync();
+
 
         }
 
@@ -33,28 +87,7 @@ namespace MyNewApp.Repositories
 
         }
 
-        public async Task<List<Entities.Task>> GetByStatusAsync(Enums.TaskStatus status)
-        {
-
-            return await _context.Tasks
-                .Where(t => t.Status == status)
-                .ToListAsync();
-        }
-
-        public async Task<List<Entities.Task>> GetByTaskOwnerAsync(string taskOwner)
-        {
-            return await _context.Tasks
-               .Where(t => t.TaskOwner.ToLower() == taskOwner.ToLower())
-               .ToListAsync();
-        }
-
-        public async Task<List<Entities.Task>> GetTaskByDueDateAsync(DateTime dueDate)
-        {
-            return await _context.Tasks
-               .Where(t => t.DueDate <= dueDate)
-               .ToListAsync();
-        }
-
+     
         public async Task<Entities.Task> UpdateAsync(Entities.Task task)
         {
             await _context.SaveChangesAsync();

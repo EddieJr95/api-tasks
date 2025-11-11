@@ -6,11 +6,8 @@ namespace MyNewApp.Services
     public interface ITaskService
     {
         Task <TaskResponseDTO> CreateTask(TaskCreateRequestDTO dto);
-        Task<List<TaskResponseDTO>> FindAllTasks();
+        Task<List<TaskResponseDTO>> FindAllTasks(string? status, string? taskOwner, DateTime? dueDate);
         Task<TaskResponseDTO> FindTaskById(int id);
-        Task<List<TaskResponseDTO>> FindTaskByStatus(Enums.TaskStatus status);
-        Task<List<TaskResponseDTO>> FindTaskByTaskOwner(string taskByTaskOwner);
-        Task<List<TaskResponseDTO>> FindTaskByDueDate(DateTime dueDate);
         Task<TaskResponseDTO> UpdateTask(int id, TaskUpdateRequestDTO dto);
         Task<bool> DeleteTask(int id);
     }

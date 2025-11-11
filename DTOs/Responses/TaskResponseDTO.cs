@@ -8,7 +8,7 @@
         public DateTime? CreatedDate { get; set; }
         public DateTime? DueDate { get; set; }
         public DateTime? UpdateDate { get; set; }
-        public Enums.TaskStatus Status { get; set; }
-        public string TaskOwner { get; set; } = string.Empty;
+        public Enums.TaskStatus? Status { get; set; }
+        public string? TaskOwner { get; set; } 
     }
 }
