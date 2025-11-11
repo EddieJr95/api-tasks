@@ -3,11 +3,9 @@
     public interface ITaskRepository
     {
         Task<Entities.Task> AddAsync(Entities.Task task);
-        Task<List<Entities.Task>> GetAllAsync();
+        Task<List<Entities.Task>> GetAllAsync(string? status, string? taskOwner, DateTime? dueDate);
         Task<Entities.Task> GetByIdAsync(int id);
-        Task<List<Entities.Task>> GetByStatusAsync(Enums.TaskStatus status);
-        Task<List<Entities.Task>> GetByTaskOwnerAsync(string taskOwner);
-        Task<List<Entities.Task>> GetTaskByDueDateAsync(DateTime dueDate);
+      
         Task<Entities.Task> UpdateAsync(Entities.Task task);
         Task<bool> DeleteAsync(int id);
     }

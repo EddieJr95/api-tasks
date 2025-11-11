@@ -15,9 +15,9 @@ namespace MyNewApp.Entities
         public DateTime? CreatedDate { get; set; }
         public DateTime? DueDate { get; set; }
         public DateTime? UpdateDate { get; set; }
-        [Required]
-        public required Enums.TaskStatus Status { get; set; }
-        [Required]
-        public required string TaskOwner { get; set; }
+       
+        public Enums.TaskStatus? Status { get; set; }
+       
+        public string? TaskOwner { get; set; }
     }
 }

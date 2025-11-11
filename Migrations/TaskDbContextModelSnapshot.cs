@@ -42,11 +42,9 @@ namespace MyNewApp.Migrations
                         .HasColumnType("timestamp with time zone");
 
                     b.Property<string>("Status")
-                        .IsRequired()
                         .HasColumnType("text");
 
                     b.Property<string>("TaskOwner")
-                        .IsRequired()
                         .HasColumnType("text");
 
                     b.Property<string>("Title")

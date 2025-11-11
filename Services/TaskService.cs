@@ -1,7 +1,6 @@
 ﻿using MyNewApp.DTOs.Requests;
 using MyNewApp.Repositories;
 using MyNewApp.DTOs.Responses;
-using Microsoft.AspNetCore.Http.HttpResults;
 
 namespace MyNewApp.Services
 {
@@ -41,17 +40,17 @@ namespace MyNewApp.Services
             };
 
         }
-        public async Task<List<TaskResponseDTO>> FindAllTasks()
+        public async Task<List<TaskResponseDTO>> FindAllTasks(string? status, string? taskOwner, DateTime? dueDate)
         {
 
-            List<Entities.Task> tasks = await _repository.GetAllAsync();
+            var tasks = await _repository.GetAllAsync(status, taskOwner, dueDate);
             var tasksDtos = tasks.Select(t => new TaskResponseDTO
             {
                 Id = t.Id,
                 Title = t.Title,
                 Description = t.Description,
-                CreatedDate = (DateTime)t.CreatedDate,
-                DueDate = (DateTime)t.DueDate,
+                CreatedDate = t.CreatedDate,
+                DueDate = t.DueDate,
                 Status = t.Status,
                 TaskOwner = t.TaskOwner
             }).ToList();
@@ -77,56 +76,6 @@ namespace MyNewApp.Services
             };
         }
 
-        public async Task <List<TaskResponseDTO>> FindTaskByStatus(Enums.TaskStatus status)
-        {
-            var tasks = await _repository.GetByStatusAsync(status);
-            var tasksDtos = tasks.Select(t => new TaskResponseDTO
-            {
-                Id = t.Id,
-                Title = t.Title,
-                Description = t.Description,
-                CreatedDate = t.CreatedDate,
-                DueDate = t.DueDate,
-                Status = t.Status,
-                TaskOwner = t.TaskOwner
-            }).ToList();
-
-            return tasksDtos;
-        }
-
-        public async Task<List<TaskResponseDTO>> FindTaskByTaskOwner(string taskOwner)
-        {
-            var tasks = await _repository.GetByTaskOwnerAsync(taskOwner);
-            var tasksDtos = tasks.Select(t => new TaskResponseDTO
-            {
-                Id = t.Id,
-                Title = t.Title,
-                Description = t.Description,
-                CreatedDate = t.CreatedDate,
-                DueDate = t.DueDate,
-                Status = t.Status,
-                TaskOwner = t.TaskOwner
-            }).ToList();
-
-            return tasksDtos;
-        }
-
-        public async Task<List<TaskResponseDTO>> FindTaskByDueDate(DateTime dueDate)
-        {
-            var tasks = await _repository.GetTaskByDueDateAsync(dueDate);
-            var tasksDtos = tasks.Select(t => new TaskResponseDTO
-            {
-                Id = t.Id,
-                Title = t.Title,
-                Description = t.Description,
-                CreatedDate = t.CreatedDate,
-                DueDate = t.DueDate,
-                Status = t.Status,
-                TaskOwner = t.TaskOwner
-            }).ToList();
-
-            return tasksDtos;
-        }
         public async Task<TaskResponseDTO> UpdateTask(int id, TaskUpdateRequestDTO dto)
         {
             var task = await _repository.GetByIdAsync(id);
@@ -158,7 +107,7 @@ namespace MyNewApp.Services
         public async Task<bool> DeleteTask(int id)
         {
             return await _repository.DeleteAsync(id);
-            
+
 
         }
     }
